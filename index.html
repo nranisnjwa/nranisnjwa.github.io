@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anis Najwa — Videographer & Video Editor</title>
+<style>
+:root{--navy:#1c344a;--blue:#4b758b;--pale:#eef2f4;--line:#d5dadf;--text:#30373c;--muted:#6f787f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--text);line-height:1.6;background:#fff}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,90%);margin:auto}
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:800;letter-spacing:2px;color:var(--navy)}
+.links{display:flex;gap:25px;color:var(--muted);font-size:13px;font-weight:700}
+.links a:hover{color:var(--blue)}
+.hero{padding:85px 0 70px;background:linear-gradient(135deg,#fff,#f3f6f7)}
+.hero-grid{display:grid;grid-template-columns:1.6fr .7fr;gap:65px;align-items:center}
+.kicker{font-size:12px;font-weight:800;letter-spacing:2.5px;color:var(--blue)}
+h1{font-size:clamp(44px,7vw,78px);line-height:1;color:var(--navy);margin:15px 0 16px}
+.tagline{font-size:21px;color:var(--blue);font-weight:600;margin:0 0 22px}
+.intro{max-width:720px;font-size:17px;line-height:1.75;color:var(--muted)}
+.btns{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{padding:12px 19px;border:1px solid var(--navy);font-size:13px;font-weight:800}
+.primary{background:var(--navy);color:#fff}
+.portrait{width:100%;max-width:300px;aspect-ratio:3/4;object-fit:cover;background:#111;margin-left:auto}
+section{padding:76px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;border-bottom:1px solid var(--line);padding-bottom:11px;margin-bottom:28px}
+.head h2{margin:0;color:var(--navy);font-size:31px}
+.head span{font-size:13px;color:var(--muted)}
+.showreel{background:var(--navy);padding:34px;color:#fff}
+.showreel h2{margin:0 0 6px;font-size:29px}
+.showreel p{margin:0;color:#dbe4e9}
+.showreel-video{position:relative;max-width:420px;margin:24px auto 0;background:#101a21;overflow:hidden}
+.showreel-video video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
+.sound-btn{position:absolute;right:14px;bottom:14px;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.62);color:#fff;padding:9px 13px;border-radius:20px;font-size:12px;font-weight:700;cursor:pointer}
+.placeholder{margin-top:24px;max-width:420px;aspect-ratio:9/16;border:1px dashed #7c94a3;display:grid;place-items:center;text-align:center;color:#c9d8df;margin-left:auto;margin-right:auto}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.filter{cursor:pointer;padding:9px 14px;background:#fff;border:1px solid var(--line);color:var(--muted);font-weight:700;font-size:12px}
+.filter.active,.filter:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:start}
+.project{border:1px solid var(--line);background:#fff;overflow:hidden}
+.video-box{background:#101a21;display:flex;justify-content:center;align-items:center}
+.video-box video{display:block;width:100%;height:auto;max-height:700px;object-fit:contain;background:#101a21}
+.info{padding:18px 19px 21px}
+.meta{font-size:11px;color:var(--blue);font-weight:800;letter-spacing:.5px}
+.info h3{margin:7px 0 4px;font-size:19px;line-height:1.25;color:var(--navy)}
+.type{font-size:12px;font-weight:700;color:var(--text)}
+.info p{font-size:12.5px;color:var(--muted);margin:5px 0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.about p{color:var(--muted);line-height:1.75}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.skill{background:var(--pale);padding:13px 15px;border-left:3px solid var(--blue);font-size:13px}
+.exp{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.exp-card{border:1px solid var(--line);padding:24px;min-height:180px}
+.exp-card .year{color:var(--blue);font-size:12px;font-weight:800}
+.exp-card h3{color:var(--navy);margin:8px 0 7px}
+.exp-card p{color:var(--muted);font-size:13px;margin:0;line-height:1.65}
+.contact{background:var(--pale)}
+.contact-box{display:flex;justify-content:space-between;align-items:center;gap:25px}
+.contact h2{color:var(--navy);font-size:34px;margin:0 0 6px}
+.contact p{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:12px}
+@media(max-width:1050px){.exp{grid-template-columns:repeat(2,1fr)}}@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.hero-grid,.about,.exp{grid-template-columns:1fr}.portrait{margin:0;max-width:260px}}
+@media(max-width:600px){.grid,.exp{grid-template-columns:1fr}.links{display:none}.contact-box{display:block}section{padding:55px 0}}
+</style>
+</head>
+<body>
+<nav><div class="container nav"><div class="brand">ANIS NAJWA</div><div class="links"><a href="#work">WORK</a><a href="#about">ABOUT</a><a href="#experience">EXPERIENCE</a><a href="#contact">CONTACT</a><a href="Nur_Anis_Najwa_CV_Premier_Clinic.pdf" download>CV</a></div></div></nav>
+
+<header class="hero"><div class="container hero-grid"><div>
+<div class="kicker">MULTIMEDIA CREATIVE</div>
+<h1>Visual stories,<br>made to move.</h1>
+<div class="tagline">Videographer • Video Editor • Content Creator</div>
+<p class="intro">I create video and visual content for social media, campaigns and brand communication — from concept and shooting to editing and publishing.</p>
+<div class="btns"><a class="btn primary" href="#work">VIEW MY WORK</a><a class="btn" href="Nur_Anis_Najwa_CV_Premier_Clinic.pdf" download>DOWNLOAD CV</a><a class="btn" href="https://mail.google.com/mail/?view=cm&fs=1&to=najwaanis@gmail.com" target="_blank" rel="noopener">CONTACT ME</a></div>
+</div><img class="portrait" src="anis-photo.jpg" alt="Anis Najwa"></div></header>
+
+<main>
+<section><div class="container"><div class="showreel"><h2>SHOWREEL</h2><p>My latest 9:16 highlight reel.</p><div class="showreel-video"><video id="showreel" autoplay muted playsinline preload="auto" controlslist="nodownload"><source src="showreel.mp4" type="video/mp4"></video><button type="button" id="soundBtn" class="sound-btn" aria-label="Turn sound on">🔇 SOUND ON</button></div></div></div></section>
+
+<section id="work"><div class="container"><div class="head"><h2>Selected Work</h2><span>2024 — 2026</span></div>
+<div class="filters"><button class="filter active" data-filter="all">ALL</button><button class="filter" data-filter="2026">2026</button><button class="filter" data-filter="2025">2025</button><button class="filter" data-filter="2024">2024</button></div>
+<div class="grid"><article class="project" data-year="2024">
+<div class="video-box"><video controls preload="metadata" poster="01_cacas_lifestyle.jpg"><source src="01_cacas_lifestyle.mp4" type="video/mp4"></video></div>
+<div class="info"><div class="meta">2024 · Caca’s Holding</div><h3>Lifestyle / Commercial Video</h3><div class="type">Lifestyle / Commercial</div><p><strong>My Role:</strong> Shooting • Editing • Posting</p></div>
+</article>
+<article class="project" data-year="2024">
+<div class="video-box"><video controls preload="metadata" poster="02_cacas_social.jpg"><source src="02_cacas_social.mp4" type="video/mp4"></video></div>
+<div class="info"><div class="meta">2024 · Caca’s Holding</div><h3>Social Media Content</h3><div class="type">Social Media Content</div><p><strong>My Role:</strong> Shooting • Editing • Posting</p></div>
+</article>
+<article class="project" data-year="2024">
+<div class="video-box"><video controls preload="metadata" poster="03_cacas_promotional.jpg"><source src="03_cacas_promotional.mp4" type="video/mp4"></video></div>
+<div class="info"><div class="meta">2024 · Caca’s Holding</div><h3>Promotional / Talking Head</h3><div class="type">Talking Head / Promotional</div><p><strong>My Role:</strong> Shooting • Editing • Posting</p></div>
+</article>
+<article class="project" data-year="2025">
+<div class="video-box"><video controls preload="metadata" poster="04_dreamcatcher_pawsntails.jpg"><source src="04_dreamcatcher_pawsntails.mp4" type="video/mp4"></video></div>
+<div class="info"><div class="meta">2025 · Dreamcatcher Global</div><h3>Paws & Tails Product Content</h3><div class="type">Product / Social Media</div><p><strong>My Role:</strong> Video Editing • Content Production</p></div>
+</article>
+<article class="project" data-year="2026">
+<div class="video-box"><video controls preload="metadata" poster="05_ingenious_jangan_lari.jpg"><source src="05_ingenious_jangan_lari.mp4" type="video/mp4"></video></div>
+<div class="info"><div class="meta">2026 · SM Ingenious International</div><h3>Jangan Lari Bila Diuji</h3><div class="type">Social / Motivational</div><p><strong>My Role:</strong> Shooting • Editing</p></div>
+</article>
+<article class="project" data-year="2026">
+<div class="video-box"><video controls preload="metadata" poster="06_ingenious_alarm_clock.jpg"><source src="06_ingenious_alarm_clock.mp4" type="video/mp4"></video></div>
+<div class="info"><div class="meta">2026 · SM Ingenious International</div><h3>AQ Alarm Clock – TF Card</h3><div class="type">Product Content</div><p><strong>My Role:</strong> Shooting • Editing</p></div>
+</article>
+<article class="project" data-year="2026">
+<div class="video-box"><video controls preload="metadata" poster="07_freelance_cust7.jpg"><source src="07_freelance_cust7.mp4" type="video/mp4"></video></div>
+<div class="info"><div class="meta">2026 · Freelance</div><h3>HYGER — Freelance Video</h3><div class="type">Freelance Video</div><p><strong>My Role:</strong> Video Production • Editing</p></div>
+</article></div></div></section>
+
+<section id="about"><div class="container about">
+<div>
+<div class="head"><h2>About Me</h2></div>
+<p><strong>Multimedia creative with hands-on experience in videography, video editing and social media content production.</strong></p>
+<p>From shooting and editing to publishing, I create visual content for brands, products, campaigns and social media platforms.</p>
+<p>My experience spans lifestyle, product, promotional and short-form content, allowing me to adapt visual style and storytelling based on the brand and audience.</p>
+</div>
+<div>
+<div class="head"><h2>What I Bring</h2></div>
+<div class="skills">
+<div class="skill">Videography & Shooting</div>
+<div class="skill">Video Editing</div>
+<div class="skill">Content Ideation</div>
+<div class="skill">Social Media Content</div>
+<div class="skill">Graphic & Motion Design</div>
+<div class="skill">Content Performance Awareness</div>
+<div class="skill">Adobe Premiere Pro</div>
+<div class="skill">Adobe After Effects</div>
+<div class="skill">CapCut</div>
+<div class="skill">Adobe Photoshop</div>
+<div class="skill">Adobe Illustrator</div>
+<div class="skill">Autodesk Maya</div>
+</div>
+</div>
+</div></section><section id="experience"><div class="container">
+<div class="head"><h2>Experience</h2><span>Career progression</span></div>
+<div class="exp">
+<div class="exp-card"><div class="year">2026 · PRESENT</div><h3>SM Ingenious International</h3><p><strong>Graphic Designer & Content Creator</strong></p><p>Shooting, editing, social content, campaigns, events, promotions and content performance.</p></div>
+<div class="exp-card"><div class="year">2025</div><h3>Dreamcatcher Global</h3><p><strong>Video Editor cum Graphic Designer</strong></p><p>Short-form video, product marketing, branding and motion graphics.</p></div>
+<div class="exp-card"><div class="year">2024</div><h3>Caca’s Holding</h3><p><strong>Video Editor cum Content Creator</strong></p><p>Shooting, editing, trend research and social media publishing.</p></div>
+<div class="exp-card"><div class="year">FREELANCE</div><h3>HYGER</h3><p><strong>Freelance Video</strong></p><p>Independent video production and editing project.</p></div>
+</div></div></section><section id="contact" class="contact"><div class="container contact-box"><div><h2>Let’s create something.</h2><p>Available for video editing, videography and content production opportunities.</p></div><a class="btn primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=najwaanis@gmail.com" target="_blank" rel="noopener">EMAIL ME</a></div></section>
+</main>
+<footer><div class="container">© 2026 Nur Anis Najwa · Videographer · Video Editor · Content Creator</div></footer>
+
+<script>
+document.querySelectorAll('.filter').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const f=btn.dataset.filter;
+    document.querySelectorAll('.project').forEach(p=>{
+      p.style.display=(f==='all'||p.dataset.year===f)?'block':'none';
+    });
+  });
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const video = document.getElementById('showreel');
+  const button = document.getElementById('soundBtn');
+
+  if (!video || !button) return;
+
+  button.addEventListener('click', function (event) {
+    event.preventDefault();
+    event.stopPropagation();
+
+    if (video.muted) {
+      video.muted = false;
+      video.volume = 1;
+      button.textContent = '🔊 SOUND ON';
+      video.play().catch(function(){});
+    } else {
+      video.muted = true;
+      button.textContent = '🔇 SOUND ON';
+    }
+  });
+
+  video.addEventListener('ended', function () {
+    video.pause();
+    video.currentTime = 0;
+    button.textContent = '🔇 SOUND ON';
+  });
+});
+</script>
+</body></html>
